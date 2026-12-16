@@ -10,9 +10,9 @@
 -- the primary toolchain's `libleanshared.so`. The `lean` shim in each toolchain
 -- dyn-loads `libleanshared.so` via `LD_LIBRARY_PATH`, so the 4.27 shim would
 -- transparently execute 4.28 code — making every cross-toolchain check a no-op
--- that simply re-runs the primary toolchain. Bump the `"4.33"` literal below
+-- that simply re-runs the primary toolchain. Bump the `"4.37"` literal below
 -- whenever the project's primary toolchain crosses a major boundary.
-example : Lean.versionString.startsWith "4.33" := by native_decide
+example : Lean.versionString.startsWith "4.37" := by native_decide
 
 /-- info: () -/
 #guard_msgs in
