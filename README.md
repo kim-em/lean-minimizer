@@ -235,3 +235,9 @@ To accept updated test outputs after review:
 ```bash
 lake exe test --accept
 ```
+
+## Lean toolchain
+
+This repository tracks every Lean release candidate and stable release; the current
+version is in [`lean-toolchain`](lean-toolchain). It is kept current by an AI agent, see
+[kim-em/toolchain-bumps](https://github.com/kim-em/toolchain-bumps).
